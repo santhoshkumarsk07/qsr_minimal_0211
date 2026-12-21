@@ -1,0 +1,654 @@
+2026-12-13 20:30:03,194 | INFO    | __main__ | Run started
+2026-12-13 20:30:03,196 | INFO    | steps.read_data | Read 6 row(s) from inventory.csv
+2026-12-13 20:30:03,198 | INFO    | steps.read_data | Read 16 row(s) from transactions.csv
+2026-12-13 20:30:03,199 | INFO    | steps.read_data | Read 2 row(s) from supplier_bills.csv
+2026-12-13 20:30:03,214 | WARNING | steps.read_data | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-13 20:30:03,214 | WARNING | steps.read_data | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-13 20:30:03,215 | WARNING | steps.read_data | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-13 20:30:03,223 | INFO    | __main__ | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-13 20:30:03,224 | WARNING | __main__ | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-13 20:30:03,225 | WARNING | __main__ | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-13 20:30:03,225 | WARNING | __main__ | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-13 20:30:03,225 | WARNING | __main__ | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-13 20:30:03,226 | WARNING | __main__ | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-13 20:30:03,226 | WARNING | __main__ | Syrup      NOT COUNTED (-): Count this item first
+2026-12-13 20:30:03,227 | WARNING | __main__ | Missing transaction ids: [106]
+2026-12-13 20:30:03,227 | INFO    | __main__ | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-13 20:30:03,231 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-13 20:30:03,231 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-13 20:30:03,232 | INFO    | __main__ | Run finished
+2026-12-13 20:51:23,256 | INFO    | __main__ | Run started
+2026-12-13 20:51:23,260 | INFO    | steps.read_data | Read 6 row(s) from inventory.csv
+2026-12-13 20:51:23,262 | INFO    | steps.read_data | Read 16 row(s) from transactions.csv
+2026-12-13 20:51:23,265 | INFO    | steps.read_data | Read 2 row(s) from supplier_bills.csv
+2026-12-13 20:51:23,282 | WARNING | steps.read_data | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-13 20:51:23,282 | WARNING | steps.read_data | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-13 20:51:23,283 | WARNING | steps.read_data | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-13 20:51:23,283 | INFO    | __main__ | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-13 20:51:23,285 | WARNING | __main__ | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-13 20:51:23,285 | WARNING | __main__ | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-13 20:51:23,286 | WARNING | __main__ | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-13 20:51:23,286 | WARNING | __main__ | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-13 20:51:23,287 | WARNING | __main__ | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-13 20:51:23,287 | WARNING | __main__ | Syrup      NOT COUNTED (-): Count this item first
+2026-12-13 20:51:23,288 | WARNING | __main__ | Missing transaction ids: [106]
+2026-12-13 20:51:23,294 | INFO    | __main__ | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-13 20:51:23,303 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-13 20:51:23,303 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-13 20:51:23,305 | INFO    | __main__ | Run finished
+2026-12-13 20:53:37,140 | INFO    | __main__ | Run started
+2026-12-13 20:53:37,144 | INFO    | steps.read_data | Read 6 row(s) from inventory.csv
+2026-12-13 20:53:37,146 | INFO    | steps.read_data | Read 16 row(s) from transactions.csv
+2026-12-13 20:53:37,148 | INFO    | steps.read_data | Read 2 row(s) from supplier_bills.csv
+2026-12-13 20:53:37,167 | WARNING | steps.read_data | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-13 20:53:37,167 | WARNING | steps.read_data | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-13 20:53:37,168 | WARNING | steps.read_data | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-13 20:53:37,168 | INFO    | __main__ | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-13 20:53:37,170 | WARNING | __main__ | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-13 20:53:37,170 | WARNING | __main__ | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-13 20:53:37,171 | WARNING | __main__ | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-13 20:53:37,171 | WARNING | __main__ | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-13 20:53:37,171 | WARNING | __main__ | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-13 20:53:37,172 | WARNING | __main__ | Syrup      NOT COUNTED (-): Count this item first
+2026-12-13 20:53:37,172 | WARNING | __main__ | Missing transaction ids: [106]
+2026-12-13 20:53:37,173 | INFO    | __main__ | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-13 20:53:37,181 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-13 20:53:37,182 | INFO    | steps.write_report | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-13 20:53:37,183 | INFO    | __main__ | Run finished
+2026-12-13 21:07:54,169 | INFO | Run started
+2026-12-13 21:07:54,172 | INFO | Read 6 row(s) from inventory.csv
+2026-12-13 21:07:54,174 | INFO | Read 16 row(s) from transactions.csv
+2026-12-13 21:07:54,177 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-13 21:07:54,194 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-13 21:07:54,194 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-13 21:07:54,195 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-13 21:07:54,196 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-13 21:07:54,197 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-13 21:07:54,198 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-13 21:07:54,198 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-13 21:07:54,199 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-13 21:07:54,200 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-13 21:07:54,201 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-13 21:07:54,202 | WARNING | Missing transaction ids: [106]
+2026-12-13 21:07:54,205 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-13 21:07:54,215 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-13 21:07:54,215 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-13 21:07:54,216 | INFO | Run finished
+2026-12-13 22:15:40,226 | INFO | Run started
+2026-12-13 22:15:40,229 | INFO | Read 6 row(s) from inventory.csv
+2026-12-13 22:15:40,230 | INFO | Read 16 row(s) from transactions.csv
+2026-12-13 22:15:40,231 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-13 22:15:40,242 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-13 22:15:40,243 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-13 22:15:40,243 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-13 22:15:40,243 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-13 22:15:40,244 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-13 22:15:40,244 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-13 22:15:40,245 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-13 22:15:40,245 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-13 22:15:40,245 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-13 22:15:40,245 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-13 22:15:40,246 | WARNING | Missing transaction ids: [106]
+2026-12-13 22:15:40,246 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-13 22:15:40,249 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-13 22:15:40,249 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-13 22:15:40,252 | INFO | Run finished
+2026-12-14 10:06:44,866 | INFO | Run started
+2026-12-14 10:06:44,869 | INFO | Read 6 row(s) from inventory.csv
+2026-12-14 10:06:44,870 | INFO | Read 16 row(s) from transactions.csv
+2026-12-14 10:06:44,872 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-14 10:06:44,882 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-14 10:06:44,883 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-14 10:06:44,883 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-14 10:06:44,884 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:06:44,885 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:06:44,886 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:06:44,886 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:06:44,887 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:06:44,887 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:06:44,887 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:06:44,888 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:06:44,888 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:06:44,898 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 10:06:44,899 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 10:06:44,899 | INFO | Run finished
+2026-12-14 10:18:02,993 | INFO | Run started
+2026-12-14 10:18:02,996 | INFO | Read 6 rows from inventory.csv
+2026-12-14 10:18:02,998 | INFO | Read 16 rows from transactions.csv
+2026-12-14 10:18:02,999 | INFO | Read 2 rows from supplier_bills.csv
+2026-12-14 10:18:03,013 | WARNING | Rejected transactions.csv [115]: Unknown item: bunn
+2026-12-14 10:18:03,013 | WARNING | Rejected transactions.csv [116]: Invalid quantity: ten
+2026-12-14 10:18:03,014 | WARNING | Rejected transactions.csv [117]: Transaction is after count time
+2026-12-14 10:18:03,014 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:18:03,015 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:18:03,016 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:18:03,016 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:18:03,017 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:18:03,017 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:18:03,017 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:18:03,018 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:18:03,018 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:18:03,025 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 10:18:03,029 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 10:18:03,029 | INFO | Run finished
+2026-12-14 10:39:09,746 | INFO | Run started
+2026-12-14 10:39:09,750 | INFO | Read 6 rows from inventory.csv
+2026-12-14 10:39:09,752 | INFO | Read 16 rows from transactions.csv
+2026-12-14 10:39:09,754 | INFO | Read 2 rows from supplier_bills.csv
+2026-12-14 10:39:09,764 | WARNING | Rejected transactions.csv [115]: Unknown item: bunn
+2026-12-14 10:39:09,764 | WARNING | Rejected transactions.csv [116]: Invalid quantity: ten
+2026-12-14 10:39:09,765 | WARNING | Rejected transactions.csv [117]: Transaction is after count time
+2026-12-14 10:39:09,766 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:39:09,767 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:39:09,767 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:39:09,768 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:39:09,768 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:39:09,769 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:39:09,769 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:39:09,770 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:39:09,771 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:39:09,773 | ERROR | Unexpected error. Details are in logs/stock_check.log
+Traceback (most recent call last):
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 105, in main
+    StockChecker().run()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 98, in run
+    self.save_report()
+    ~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 73, in save_report
+    text = make_report(self.items, self.expected, self.result, self.problems,
+                       self.missing_ids, self.rejected, self.bills)
+TypeError: make_report() takes 2 positional arguments but 7 were given
+2026-12-14 10:39:50,790 | INFO | Run started
+2026-12-14 10:39:50,803 | INFO | Read 6 rows from inventory.csv
+2026-12-14 10:39:50,807 | INFO | Read 16 rows from transactions.csv
+2026-12-14 10:39:50,814 | INFO | Read 2 rows from supplier_bills.csv
+2026-12-14 10:39:50,829 | WARNING | Rejected transactions.csv [115]: Unknown item: bunn
+2026-12-14 10:39:50,831 | WARNING | Rejected transactions.csv [116]: Invalid quantity: ten
+2026-12-14 10:39:50,832 | WARNING | Rejected transactions.csv [117]: Transaction is after count time
+2026-12-14 10:39:50,833 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:39:50,834 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:39:50,835 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:39:50,835 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:39:50,835 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:39:50,836 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:39:50,837 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:39:50,838 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:39:50,838 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:39:50,843 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 10:39:50,847 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 10:39:50,848 | INFO | Run finished
+2026-12-14 10:42:19,006 | INFO | Run started
+2026-12-14 10:42:19,011 | INFO | Read 6 rows from inventory.csv
+2026-12-14 10:42:19,014 | INFO | Read 16 rows from transactions.csv
+2026-12-14 10:42:19,015 | INFO | Read 2 rows from supplier_bills.csv
+2026-12-14 10:42:19,032 | WARNING | Rejected transactions.csv [115]: Unknown item: bunn
+2026-12-14 10:42:19,032 | WARNING | Rejected transactions.csv [116]: Invalid quantity: ten
+2026-12-14 10:42:19,033 | WARNING | Rejected transactions.csv [117]: Transaction is after count time
+2026-12-14 10:42:19,033 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:42:19,034 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:42:19,034 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:42:19,035 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:42:19,035 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:42:19,035 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:42:19,036 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:42:19,036 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:42:19,037 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:42:19,050 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 10:42:19,051 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 10:42:19,051 | INFO | Run finished
+2026-12-14 10:49:22,003 | INFO | Run started
+2026-12-14 10:49:22,006 | INFO | Read 6 rows from inventory.csv
+2026-12-14 10:49:22,007 | INFO | Read 16 rows from transactions.csv
+2026-12-14 10:49:22,009 | INFO | Read 2 rows from supplier_bills.csv
+2026-12-14 10:49:22,027 | WARNING | Rejected transactions.csv [115]: Unknown item: bunn
+2026-12-14 10:49:22,030 | WARNING | Rejected transactions.csv [116]: Invalid quantity: ten
+2026-12-14 10:49:22,047 | WARNING | Rejected transactions.csv [117]: Transaction is after count time
+2026-12-14 10:49:22,053 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 10:49:22,064 | WARNING | Bun        SHORTAGE (-50): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 10:49:22,066 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 10:49:22,066 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 10:49:22,067 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-14 10:49:22,070 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 10:49:22,071 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 10:49:22,072 | WARNING | Missing transaction ids: [106]
+2026-12-14 10:49:22,074 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 10:49:22,084 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 10:49:22,086 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 10:49:22,088 | INFO | Run finished
+2026-12-14 20:35:34,340 | INFO | Run started
+2026-12-14 20:35:34,345 | INFO | Read 6 row(s) from inventory.csv
+2026-12-14 20:35:34,347 | INFO | Read 16 row(s) from transactions.csv
+2026-12-14 20:35:34,349 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-14 20:35:34,378 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-14 20:35:34,379 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-14 20:35:34,380 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-14 20:35:34,380 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 20:35:54,304 | WARNING | Bun        SHORTAGE (-37): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 20:35:54,304 | WARNING | Patty      EXCESS (+40): No record explains it: delivery not entered or counting mistake. Recount.
+2026-12-14 20:35:54,304 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 20:35:54,305 | WARNING | Fries      SHORTAGE (-7): Bill INV2 (40) delivered but not entered; Only 23 on the shelf, reorder level is 80
+2026-12-14 20:35:54,305 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 20:35:54,306 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 20:35:54,306 | WARNING | Missing transaction ids: [106]
+2026-12-14 20:35:54,306 | INFO | Summary: 2 SHORTAGE, 1 EXCESS, 2 MATCH, 1 NOT COUNTED
+2026-12-14 20:35:54,311 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 20:35:54,311 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 20:35:54,311 | INFO | Run finished
+2026-12-14 20:43:09,956 | INFO | Run started
+2026-12-14 20:43:09,959 | INFO | Read 6 row(s) from inventory.csv
+2026-12-14 20:43:09,960 | INFO | Read 16 row(s) from transactions.csv
+2026-12-14 20:43:09,962 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-14 20:43:09,977 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-14 20:43:09,977 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-14 20:43:09,978 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-14 20:43:09,978 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 20:43:16,146 | WARNING | Bun        SHORTAGE (-98): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-14 20:43:16,146 | WARNING | Patty      SHORTAGE (-50): Only 0 on the shelf, reorder level is 20
+2026-12-14 20:43:16,146 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 20:43:16,147 | WARNING | Fries      EXCESS (+59): Bill INV2 (40) delivered but not entered
+2026-12-14 20:43:16,147 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 20:43:16,147 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 20:43:16,148 | WARNING | Missing transaction ids: [106]
+2026-12-14 20:43:16,149 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 20:43:16,153 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 20:43:16,154 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 20:43:16,154 | INFO | Run finished
+2026-12-14 22:03:13,269 | INFO | Run started
+2026-12-14 22:03:13,274 | INFO | Read 6 row(s) from inventory.csv
+2026-12-14 22:03:13,276 | INFO | Read 16 row(s) from transactions.csv
+2026-12-14 22:03:13,283 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-14 22:03:13,302 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-14 22:03:13,302 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-14 22:03:13,303 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-14 22:03:13,303 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-14 22:03:17,045 | WARNING | Bun        SHORTAGE (-120): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received; Only 0 on the shelf, reorder level is 20
+2026-12-14 22:03:17,045 | WARNING | Patty      SHORTAGE (-17): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-14 22:03:17,046 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-14 22:03:17,046 | WARNING | Fries      EXCESS (+3): Bill INV2 (40) delivered but not entered; Only 33 on the shelf, reorder level is 80
+2026-12-14 22:03:17,046 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-14 22:03:17,047 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-14 22:03:17,047 | WARNING | Missing transaction ids: [106]
+2026-12-14 22:03:17,047 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-14 22:03:17,051 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-14 22:03:17,052 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-14 22:03:17,053 | INFO | Run finished
+2026-12-15 11:02:56,535 | INFO | Run started
+2026-12-15 11:02:56,561 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 11:02:56,591 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 11:02:56,604 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 11:02:56,694 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 11:02:56,696 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 11:02:56,699 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 11:02:56,700 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 11:03:01,165 | WARNING | Bun        SHORTAGE (-109): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received; Only 11 on the shelf, reorder level is 20
+2026-12-15 11:03:01,165 | WARNING | Patty      SHORTAGE (-48): Only 2 on the shelf, reorder level is 20
+2026-12-15 11:03:01,165 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-15 11:03:01,166 | WARNING | Fries      SHORTAGE (-8): Bill INV2 (40) delivered but not entered; Only 22 on the shelf, reorder level is 80
+2026-12-15 11:03:01,166 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-15 11:03:01,166 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-15 11:03:01,167 | WARNING | Missing transaction ids: [106]
+2026-12-15 11:03:01,167 | INFO | Summary: 3 SHORTAGE, 2 MATCH, 1 NOT COUNTED
+2026-12-15 11:03:01,172 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-15 11:03:01,172 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.csv
+2026-12-15 11:03:01,172 | INFO | Run finished
+2026-12-15 11:39:37,940 | INFO | Run started
+2026-12-15 11:39:37,956 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 11:39:37,964 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 11:39:38,015 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 11:39:38,100 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 11:39:38,119 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 11:39:38,161 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 11:39:38,177 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 13:26:07,884 | INFO | Run started
+2026-12-15 13:26:07,888 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 13:26:07,889 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 13:26:07,891 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 13:26:07,910 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 13:26:07,910 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 13:26:07,910 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 13:26:07,911 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 13:26:13,668 | WARNING | Bun        SHORTAGE (-98): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-15 13:26:13,669 | WARNING | Patty      SHORTAGE (-28): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-15 13:26:13,669 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-15 13:26:13,669 | WARNING | Fries      SHORTAGE (-8): Bill INV2 (40) delivered but not entered; Only 22 on the shelf, reorder level is 80
+2026-12-15 13:26:13,670 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-15 13:26:13,670 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-15 13:26:13,670 | WARNING | Missing transaction ids: [106]
+2026-12-15 13:26:13,671 | INFO | Summary: 3 SHORTAGE, 2 MATCH, 1 NOT COUNTED
+2026-12-15 13:26:13,673 | INFO | Report saved: output\stock_report.txt
+2026-12-15 13:26:13,674 | INFO | Run finished
+2026-12-15 13:32:21,001 | INFO | Run started
+2026-12-15 13:32:21,005 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 13:32:21,006 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 13:32:21,008 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 13:32:21,025 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 13:32:21,026 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 13:32:21,026 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 13:32:21,027 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 13:32:24,784 | WARNING | Bun        SHORTAGE (-98): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-15 13:32:24,784 | WARNING | Patty      SHORTAGE (-17): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-15 13:32:24,786 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-15 13:32:24,787 | WARNING | Fries      EXCESS (+3): Bill INV2 (40) delivered but not entered; Only 33 on the shelf, reorder level is 80
+2026-12-15 13:32:24,787 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-15 13:32:24,788 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-15 13:32:24,789 | WARNING | Missing transaction ids: [106]
+2026-12-15 13:32:24,789 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-15 13:32:24,792 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-15 13:32:24,793 | INFO | Run finished
+2026-12-15 13:32:57,775 | INFO | Run started
+2026-12-15 13:32:57,789 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 13:32:57,800 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 13:32:57,807 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 13:32:57,830 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 13:32:57,833 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 13:32:57,859 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 13:32:57,896 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 13:33:03,106 | WARNING | Bun        SHORTAGE (-97): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-15 13:33:03,106 | WARNING | Patty      SHORTAGE (-16): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-15 13:33:03,107 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-15 13:33:03,107 | WARNING | Fries      EXCESS (+15): Bill INV2 (40) delivered but not entered; Only 45 on the shelf, reorder level is 80
+2026-12-15 13:33:03,107 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-15 13:33:03,108 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-15 13:33:03,108 | WARNING | Missing transaction ids: [106]
+2026-12-15 13:33:03,109 | INFO | Summary: 2 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-15 13:33:03,113 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-15 13:33:03,114 | INFO | Run finished
+2026-12-15 13:42:16,640 | INFO | Run started
+2026-12-15 13:42:16,643 | INFO | Read 6 row(s) from inventory.csv
+2026-12-15 13:42:16,644 | INFO | Read 16 row(s) from transactions.csv
+2026-12-15 13:42:16,646 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-15 13:42:16,670 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-15 13:42:16,671 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-15 13:42:16,672 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-15 13:42:16,673 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-15 13:42:21,867 | WARNING | Bun        EXCESS (+224): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-15 13:42:21,869 | WARNING | Patty      SHORTAGE (-5): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-15 13:42:21,870 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-15 13:42:21,872 | WARNING | Fries      EXCESS (+13): Bill INV2 (40) delivered but not entered; Only 43 on the shelf, reorder level is 80
+2026-12-15 13:42:21,872 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-15 13:42:21,873 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-15 13:42:21,874 | WARNING | Missing transaction ids: [106]
+2026-12-15 13:42:21,875 | INFO | Summary: 2 EXCESS, 1 SHORTAGE, 2 MATCH, 1 NOT COUNTED
+2026-12-15 13:42:21,879 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-15 13:42:21,880 | INFO | Run finished
+2026-12-16 09:41:25,361 | INFO | Run started
+2026-12-16 09:41:25,368 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:41:25,374 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:41:25,435 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:41:25,480 | WARNING | Rejected inventory.csv [Bun]: row has more columns than the header
+2026-12-16 09:41:25,500 | WARNING | Rejected inventory.csv [Patty]: row has more columns than the header
+2026-12-16 09:41:25,517 | WARNING | Rejected inventory.csv [Cheese]: row has more columns than the header
+2026-12-16 09:41:25,522 | WARNING | Rejected inventory.csv [Fries]: row has more columns than the header
+2026-12-16 09:41:25,530 | WARNING | Rejected inventory.csv [Lettuce]: row has more columns than the header
+2026-12-16 09:41:25,535 | WARNING | Rejected inventory.csv [Syrup]: row has more columns than the header
+2026-12-16 09:41:25,539 | WARNING | Rejected transactions.csv [101]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,552 | WARNING | Rejected transactions.csv [102]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,558 | WARNING | Rejected transactions.csv [103]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,572 | WARNING | Rejected transactions.csv [104]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,596 | WARNING | Rejected transactions.csv [105]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,610 | WARNING | Rejected transactions.csv [107]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,617 | WARNING | Rejected transactions.csv [108]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,621 | WARNING | Rejected transactions.csv [109]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,624 | WARNING | Rejected transactions.csv [110]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,625 | WARNING | Rejected transactions.csv [111]: unknown item 'Fries' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,626 | WARNING | Rejected transactions.csv [112]: unknown item 'Fries' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,645 | WARNING | Rejected transactions.csv [113]: unknown item 'Lettuce' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,654 | WARNING | Rejected transactions.csv [114]: unknown item 'Lettuce' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,655 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,656 | WARNING | Rejected transactions.csv [116]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,656 | WARNING | Rejected transactions.csv [117]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:41:25,657 | WARNING | Rejected supplier_bills.csv [INV1]: item is not in inventory.csv
+2026-12-16 09:41:25,661 | WARNING | Rejected supplier_bills.csv [INV2]: item is not in inventory.csv
+2026-12-16 09:41:25,668 | INFO | Data ready: 0 item(s), 0 transaction(s), 0 bill(s), 24 rejected row(s)
+2026-12-16 09:41:25,670 | WARNING | No supplier bills loaded, bill checks skipped
+2026-12-16 09:41:25,676 | WARNING | Missing transaction ids: [106]
+2026-12-16 09:41:25,685 | INFO | Summary: 
+2026-12-16 09:41:25,705 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 09:41:25,706 | INFO | Run finished
+2026-12-16 09:42:07,136 | INFO | Run started
+2026-12-16 09:42:07,139 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:42:07,140 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:42:07,142 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:42:07,169 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:42:07,169 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 09:42:07,171 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 09:42:07,172 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 09:42:29,598 | WARNING | Bun        SHORTAGE (-97): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 09:42:29,598 | WARNING | Patty      EXCESS (+406): No record explains it: delivery not entered or counting mistake. Recount.
+2026-12-16 09:42:29,599 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 09:42:29,599 | WARNING | Fries      EXCESS (+315): Bill INV2 (40) delivered but not entered
+2026-12-16 09:42:29,599 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 09:42:29,600 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 09:42:29,600 | WARNING | Missing transaction ids: [106]
+2026-12-16 09:42:29,600 | INFO | Summary: 1 SHORTAGE, 2 EXCESS, 2 MATCH, 1 NOT COUNTED
+2026-12-16 09:42:29,603 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 09:42:29,603 | INFO | Run finished
+2026-12-16 09:42:37,251 | INFO | Run started
+2026-12-16 09:42:37,254 | ERROR | Stopped: inventory.csv is missing column(s): item
+2026-12-16 09:43:18,119 | INFO | Run started
+2026-12-16 09:43:18,171 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:43:18,267 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:43:18,365 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:43:18,398 | WARNING | Rejected inventory.csv [Bun]: row has more columns than the header
+2026-12-16 09:43:18,500 | WARNING | Rejected inventory.csv [Patty]: row has more columns than the header
+2026-12-16 09:43:18,542 | WARNING | Rejected inventory.csv [Cheese]: row has more columns than the header
+2026-12-16 09:43:18,564 | WARNING | Rejected inventory.csv [Fries]: row has more columns than the header
+2026-12-16 09:43:18,569 | WARNING | Rejected inventory.csv [Lettuce]: row has more columns than the header
+2026-12-16 09:43:18,577 | WARNING | Rejected inventory.csv [Syrup]: row has more columns than the header
+2026-12-16 09:43:18,607 | WARNING | Rejected transactions.csv [101]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,629 | WARNING | Rejected transactions.csv [102]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,661 | WARNING | Rejected transactions.csv [103]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,676 | WARNING | Rejected transactions.csv [104]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,686 | WARNING | Rejected transactions.csv [105]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,697 | WARNING | Rejected transactions.csv [107]: unknown item 'Patty' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,698 | WARNING | Rejected transactions.csv [108]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,698 | WARNING | Rejected transactions.csv [109]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,699 | WARNING | Rejected transactions.csv [110]: unknown item 'Cheese' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,699 | WARNING | Rejected transactions.csv [111]: unknown item 'Fries' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,700 | WARNING | Rejected transactions.csv [112]: unknown item 'Fries' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,700 | WARNING | Rejected transactions.csv [113]: unknown item 'Lettuce' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,701 | WARNING | Rejected transactions.csv [114]: unknown item 'Lettuce' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,702 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,703 | WARNING | Rejected transactions.csv [116]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,705 | WARNING | Rejected transactions.csv [117]: unknown item 'Bun' (add it to inventory.csv if it is new)
+2026-12-16 09:43:18,711 | WARNING | Rejected supplier_bills.csv [INV1]: item is not in inventory.csv
+2026-12-16 09:43:18,720 | WARNING | Rejected supplier_bills.csv [INV2]: item is not in inventory.csv
+2026-12-16 09:43:18,731 | INFO | Data ready: 0 item(s), 0 transaction(s), 0 bill(s), 24 rejected row(s)
+2026-12-16 09:43:18,732 | WARNING | No supplier bills loaded, bill checks skipped
+2026-12-16 09:43:18,737 | WARNING | Missing transaction ids: [106]
+2026-12-16 09:43:18,745 | INFO | Summary: 
+2026-12-16 09:43:18,785 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 09:43:18,799 | INFO | Run finished
+2026-12-16 09:45:44,742 | INFO | Run started
+2026-12-16 09:45:44,745 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:45:44,746 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:45:44,748 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:45:44,761 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:45:44,762 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 09:45:44,763 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 09:45:44,763 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 09:47:18,888 | ERROR | Stopped by the user
+2026-12-16 09:47:21,392 | INFO | Run started
+2026-12-16 09:47:21,495 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:47:21,517 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:47:21,529 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:47:21,572 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:47:21,585 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 09:47:21,588 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 09:47:21,590 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 09:50:38,986 | WARNING | Bun        SHORTAGE (-15): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 09:50:38,986 | WARNING | Patty      EXCESS (+746): No record explains it: delivery not entered or counting mistake. Recount.
+2026-12-16 09:50:38,987 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 09:50:38,987 | WARNING | Fries      EXCESS (+534): Bill INV2 (40) delivered but not entered
+2026-12-16 09:50:38,988 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 09:50:38,988 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 09:50:38,988 | WARNING | Missing transaction ids: [106]
+2026-12-16 09:50:38,989 | INFO | Summary: 1 SHORTAGE, 2 EXCESS, 2 MATCH, 1 NOT COUNTED
+2026-12-16 09:50:38,993 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 09:50:38,993 | INFO | Run finished
+2026-12-16 09:54:26,395 | INFO | Run started
+2026-12-16 09:54:26,497 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:54:26,594 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:54:26,644 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:54:26,690 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:54:26,690 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 09:54:26,691 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 09:54:26,691 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 09:55:00,739 | WARNING | Bun        SHORTAGE (-99): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 09:55:00,740 | WARNING | Patty      EXCESS (+382): No record explains it: delivery not entered or counting mistake. Recount.
+2026-12-16 09:55:00,740 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 09:55:00,740 | WARNING | Fries      EXCESS (+202): Bill INV2 (40) delivered but not entered
+2026-12-16 09:55:00,741 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 09:55:00,741 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 09:55:00,741 | WARNING | Missing transaction ids: [106]
+2026-12-16 09:55:00,742 | INFO | Summary: 1 SHORTAGE, 2 EXCESS, 2 MATCH, 1 NOT COUNTED
+2026-12-16 09:55:00,744 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 09:55:00,744 | INFO | Run finished
+2026-12-16 09:55:57,683 | INFO | Run started
+2026-12-16 09:55:57,692 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 09:55:57,700 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 09:55:57,708 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 09:55:57,716 | WARNING | Item Patty has bad data: opening_qty is missing
+2026-12-16 09:55:57,748 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 09:55:57,758 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 09:55:57,760 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 09:55:57,763 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 10:02:29,410 | WARNING | Bun        EXCESS (+3): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 10:02:29,411 | WARNING | Patty      BAD DATA (-): Fix this item's data in inventory.csv and run again
+2026-12-16 10:02:29,411 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 10:02:29,411 | WARNING | Fries      EXCESS (+93): Bill INV2 (40) delivered but not entered
+2026-12-16 10:02:29,412 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 10:02:29,412 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 10:02:29,413 | WARNING | Missing transaction ids: [106]
+2026-12-16 10:02:29,414 | INFO | Summary: 2 EXCESS, 1 BAD DATA, 2 MATCH, 1 NOT COUNTED
+2026-12-16 10:02:29,418 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 10:02:29,419 | INFO | Run finished
+2026-12-16 10:02:34,724 | INFO | Run started
+2026-12-16 10:02:34,740 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 10:02:34,769 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 10:02:34,778 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 10:02:34,822 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 10:02:34,839 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 10:02:34,858 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 10:02:34,860 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 10:03:27,648 | WARNING | Bun        EXCESS (+3): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 10:03:27,648 | WARNING | Patty      EXCESS (+406): No record explains it: delivery not entered or counting mistake. Recount.
+2026-12-16 10:03:27,649 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 10:03:27,649 | WARNING | Fries      EXCESS (+36): Bill INV2 (40) delivered but not entered; Only 66 on the shelf, reorder level is 80
+2026-12-16 10:03:27,650 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 10:03:27,650 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 10:03:27,650 | WARNING | Missing transaction ids: [106]
+2026-12-16 10:03:27,651 | INFO | Summary: 3 EXCESS, 2 MATCH, 1 NOT COUNTED
+2026-12-16 10:03:27,653 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 10:03:27,653 | INFO | Run finished
+2026-12-16 10:11:32,278 | INFO | Run started
+2026-12-16 10:11:32,279 | ERROR | Unexpected error. Details are in logs/stock_check.log
+Traceback (most recent call last):
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 105, in main
+    StockChecker().run()
+    ~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 95, in run
+    self.load_data()
+    ~~~~~~~~~~~~~~^^
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\main.py", line 37, in load_data
+    inventory_rows = read_csv(self.data_dir, "inventory.csv", ["item", "opening_qty"])
+  File "C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\steps\read_data.py", line 70, in read_csv
+    with open(path, newline="", encoding= ["utf-8-sig", "cp1252"]) as handle:   # utf-8-sig removes the Excel BOM
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: open() argument 'encoding' must be str or None, not list
+2026-12-16 10:12:14,782 | INFO | Run started
+2026-12-16 10:12:14,785 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 10:12:14,787 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 10:12:14,788 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 10:12:14,789 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 10:12:14,803 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 10:12:14,804 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 10:12:14,804 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 10:12:14,805 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 10:13:27,673 | WARNING | Bun        BAD DATA (-): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 10:13:27,674 | WARNING | Patty      SHORTAGE (-27): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-16 10:13:27,674 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 10:13:27,674 | WARNING | Fries      EXCESS (+40): Bill INV2 (40) delivered but not entered; Only 70 on the shelf, reorder level is 80
+2026-12-16 10:13:27,675 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 10:13:27,675 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 10:13:27,675 | WARNING | Missing transaction ids: [106]
+2026-12-16 10:13:27,676 | INFO | Summary: 1 BAD DATA, 1 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-16 10:13:27,679 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 10:13:27,680 | INFO | Run finished
+2026-12-16 10:13:32,743 | INFO | Run started
+2026-12-16 10:13:32,746 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 10:13:32,748 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 10:13:32,750 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 10:13:32,751 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 10:13:32,766 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 10:13:32,767 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 10:13:32,767 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 10:13:32,768 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 10:14:01,049 | WARNING | Bun        BAD DATA (-): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 10:14:01,049 | WARNING | Patty      SHORTAGE (-38): Only 12 on the shelf, reorder level is 20
+2026-12-16 10:14:01,049 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 10:14:01,050 | WARNING | Fries      SHORTAGE (-18): Bill INV2 (40) delivered but not entered; Only 12 on the shelf, reorder level is 80
+2026-12-16 10:14:01,050 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 10:14:01,050 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 10:14:01,051 | WARNING | Missing transaction ids: [103, 106]
+2026-12-16 10:14:01,051 | INFO | Summary: 1 BAD DATA, 2 SHORTAGE, 2 MATCH, 1 NOT COUNTED
+2026-12-16 10:14:01,053 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 10:14:01,054 | INFO | Run finished
+2026-12-16 10:56:32,207 | INFO | Run started
+2026-12-16 10:56:32,326 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 10:56:32,377 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 10:56:32,403 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 10:56:32,408 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 10:56:32,435 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 10:56:32,446 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 10:56:32,449 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 10:56:32,451 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 10:56:35,253 | WARNING | Bun        BAD DATA (-): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 10:56:35,254 | WARNING | Patty      SHORTAGE (-38): Only 12 on the shelf, reorder level is 20
+2026-12-16 10:56:35,254 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 10:56:35,254 | WARNING | Fries      SHORTAGE (-18): Bill INV2 (40) delivered but not entered; Only 12 on the shelf, reorder level is 80
+2026-12-16 10:56:35,255 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 10:56:35,255 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 10:56:35,255 | WARNING | Missing transaction ids: [103, 106]
+2026-12-16 10:56:35,256 | INFO | Summary: 1 BAD DATA, 2 SHORTAGE, 2 MATCH, 1 NOT COUNTED
+2026-12-16 10:56:35,258 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 10:56:35,258 | INFO | Run finished
+2026-12-16 15:04:14,234 | INFO | Run started
+2026-12-16 15:04:14,238 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 15:04:14,240 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 15:04:14,242 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 15:04:14,242 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 15:04:14,258 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 15:04:14,259 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 15:04:14,259 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 15:04:14,260 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 15:06:46,941 | WARNING | Bun        BAD DATA (-): Bill INV1 entered twice (id 101 and 102); Bill INV1 entered as 100 but only 50 was received
+2026-12-16 15:06:46,943 | WARNING | Patty      SHORTAGE (-27): No record explains it: waste, theft or counting mistake. Recount.
+2026-12-16 15:06:46,943 | WARNING | Cheese     MATCH (+0): Day 2026-12-03 used 20, normal is 5
+2026-12-16 15:06:46,944 | WARNING | Fries      EXCESS (+13): Bill INV2 (40) delivered but not entered; Only 43 on the shelf, reorder level is 80
+2026-12-16 15:06:46,944 | WARNING | Lettuce    MATCH (+0): Waste is 29% of everything taken out (8 of 28); Only 2 on the shelf, reorder level is 10
+2026-12-16 15:06:46,945 | WARNING | Syrup      NOT COUNTED (-): Count this item first
+2026-12-16 15:06:46,946 | WARNING | Missing transaction ids: [103, 106]
+2026-12-16 15:06:46,946 | INFO | Summary: 1 BAD DATA, 1 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED
+2026-12-16 15:06:46,950 | INFO | Report saved: C:\Users\SanthoshkumarAsokan\Downloads\qsr_minimal_0211\qsr_minimal\output\stock_report.txt
+2026-12-16 15:06:46,950 | INFO | Run finished
+2026-12-16 18:40:46,421 | INFO | Run started
+2026-12-16 18:40:46,567 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 18:40:46,570 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 18:40:46,573 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 18:40:46,573 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 18:40:46,593 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 18:40:46,595 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 18:40:46,596 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 18:40:46,597 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)
+2026-12-16 21:00:19,409 | ERROR | Stopped by the user
+2026-12-16 21:08:36,037 | INFO | Run started
+2026-12-16 21:08:36,040 | INFO | Read 6 row(s) from inventory.csv
+2026-12-16 21:08:36,042 | INFO | Read 16 row(s) from transactions.csv
+2026-12-16 21:08:36,043 | INFO | Read 2 row(s) from supplier_bills.csv
+2026-12-16 21:08:36,043 | WARNING | Item Bun has bad data: opening_qty 'asdf' is not valid
+2026-12-16 21:08:36,104 | WARNING | Rejected transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+2026-12-16 21:08:36,163 | WARNING | Rejected transactions.csv [116]: quantity 'ten' is not a number
+2026-12-16 21:08:36,208 | WARNING | Rejected transactions.csv [117]: entry is after the stock count time
+2026-12-16 21:08:36,230 | INFO | Data ready: 6 item(s), 13 transaction(s), 2 bill(s), 3 rejected row(s)

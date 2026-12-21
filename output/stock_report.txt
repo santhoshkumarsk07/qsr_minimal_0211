@@ -1,0 +1,58 @@
+STOCK MISMATCH REPORT
+------------------------------------------------------------
+Rows not used (fix and run again):
+  - transactions.csv [115]: unknown item 'Bunn' (add it to inventory.csv if it is new)
+  - transactions.csv [116]: quantity 'ten' is not a number
+  - transactions.csv [117]: entry is after the stock count time
+------------------------------------------------------------
+Item         System    Shelf     Diff       Value   Status
+----------------------------------------------------------------------
+Bun               -       70        -           -   BAD DATA
+Patty            50       23      -27     -540.00   SHORTAGE
+Cheese           90       90       +0       +0.00   MATCH
+Fries            30       43      +13      +52.00   EXCESS
+Lettuce           2        2       +0       +0.00   MATCH
+Syrup            20        -        -           -   NOT COUNTED
+
+DETAILS
+
+Bun: BAD DATA (-)
+  Found : Bill INV1 entered twice (id 101 and 102)
+  Found : Bill INV1 entered as 100 but only 50 was received
+  Reason: Fix this item's data in inventory.csv and run again
+
+Patty: SHORTAGE (-27)
+  Reason: First count: 45.0, Recount: 23.0
+  Reason: No record explains it: waste, theft or counting mistake. Recount.
+
+Cheese: MATCH (+0)
+  Found : Day 2026-12-03 used 20, normal is 5
+  Reason: Too much used: over-portioning, waste or theft
+  Reason: Stock matches, but the findings above may cancel each other out: check them
+
+Fries: EXCESS (+13)
+  Found : Bill INV2 (40) delivered but not entered
+  Found : Only 43 on the shelf, reorder level is 80
+  Reason: First count: 70.0, Recount: 43.0
+  Reason: Delivery came but was not entered in the system
+  Reason: Order this item now
+
+Lettuce: MATCH (+0)
+  Found : Waste is 29% of everything taken out (8 of 28)
+  Found : Only 2 on the shelf, reorder level is 10
+  Reason: Too much waste: check portioning, storage and the ordering quantity
+  Reason: Order this item now
+
+Syrup: NOT COUNTED (-)
+  Reason: Count this item first
+
+SUPPLIERS
+  Supplier              Bills  Short units
+  Fresh Bakes               1            0
+  Farm Cold Foods           1            0
+
+MONEY LOST IN SHORTAGES: Rs 540.00
+
+Missing transaction ids: [103, 106] (deleted or not saved, check the log)
+
+SUMMARY: 1 BAD DATA, 1 SHORTAGE, 2 MATCH, 1 EXCESS, 1 NOT COUNTED

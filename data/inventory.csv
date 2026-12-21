@@ -1,0 +1,7 @@
+item,unit,case_size,opening_qty,counted_qty,recount_qty,tolerance_qty,unit_cost,reorder_level
+Bun,pcs,50,asdf,70,,,5,20
+Patty,pcs,,45,,0,20,20
+Cheese,pcs,,120,90,,,8,30
+Fries,pcs,,50,70,,,4,80
+Lettuce,pcs,,30,2,,,3,10
+Syrup,pcs,,20,,,,50,5
