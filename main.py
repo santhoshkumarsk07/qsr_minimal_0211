@@ -117,4 +117,8 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+<<<<<<< HEAD
 print("Branch two")
+=======
+print("branch one")
+>>>>>>> feature/branch-one
