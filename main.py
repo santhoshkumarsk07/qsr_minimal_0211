@@ -117,16 +117,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
-<<<<<<< HEAD
-print("Python Application - f2git ")
-# Feature One change
-=======
-print("Python Application - Updated from GitHub")
-<<<<<<< HEAD
-
-# Feature Two - Updated inventory validation
->>>>>>> feature/python-two
-=======
-# Feature One change
-
->>>>>>> 13cbf659e3605831b43096a8807095982b73e63e
+print("Branch two")
